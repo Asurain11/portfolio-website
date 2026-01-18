@@ -1,0 +1,406 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+
+@custom-variant dark (&:is(.dark *));
+
+:root {
+  --background: oklch(0.08 0.02 280);
+  --foreground: oklch(0.98 0 0);
+  --card: oklch(0.12 0.02 280);
+  --card-foreground: oklch(0.98 0 0);
+  --card-rgb: 18, 18, 30;
+  --popover: oklch(0.12 0.02 280);
+  --popover-foreground: oklch(0.98 0 0);
+  --primary: oklch(0.7 0.25 320);
+  --primary-foreground: oklch(0.98 0 0);
+  --secondary: oklch(0.2 0.03 280);
+  --secondary-foreground: oklch(0.98 0 0);
+  --muted: oklch(0.15 0.02 280);
+  --muted-foreground: oklch(0.65 0 0);
+  --accent: oklch(0.5 0.3 280);
+  --accent-foreground: oklch(0.98 0 0);
+  --destructive: oklch(0.577 0.245 27.325);
+  --destructive-foreground: oklch(0.577 0.245 27.325);
+  --border: oklch(0.25 0.02 280);
+  --input: oklch(0.2 0.02 280);
+  --ring: oklch(0.7 0.25 320);
+  --chart-1: oklch(0.7 0.25 320);
+  --chart-2: oklch(0.5 0.3 280);
+  --chart-3: oklch(0.6 0.2 300);
+  --chart-4: oklch(0.65 0.22 340);
+  --chart-5: oklch(0.55 0.25 260);
+  --radius: 0.75rem;
+  --sidebar: oklch(0.1 0.02 280);
+  --sidebar-foreground: oklch(0.98 0 0);
+  --sidebar-primary: oklch(0.7 0.25 320);
+  --sidebar-primary-foreground: oklch(0.98 0 0);
+  --sidebar-accent: oklch(0.2 0.03 280);
+  --sidebar-accent-foreground: oklch(0.98 0 0);
+  --sidebar-border: oklch(0.25 0.02 280);
+  --sidebar-ring: oklch(0.7 0.25 320);
+}
+
+.dark {
+  --background: oklch(0.08 0.02 280);
+  --foreground: oklch(0.98 0 0);
+  --card: oklch(0.12 0.02 280);
+  --card-foreground: oklch(0.98 0 0);
+  --card-rgb: 18, 18, 30;
+  --popover: oklch(0.12 0.02 280);
+  --popover-foreground: oklch(0.98 0 0);
+  --primary: oklch(0.7 0.25 320);
+  --primary-foreground: oklch(0.98 0 0);
+  --secondary: oklch(0.2 0.03 280);
+  --secondary-foreground: oklch(0.98 0 0);
+  --muted: oklch(0.15 0.02 280);
+  --muted-foreground: oklch(0.65 0 0);
+  --accent: oklch(0.5 0.3 280);
+  --accent-foreground: oklch(0.98 0 0);
+  --destructive: oklch(0.396 0.141 25.723);
+  --destructive-foreground: oklch(0.637 0.237 25.331);
+  --border: oklch(0.25 0.02 280);
+  --input: oklch(0.2 0.02 280);
+  --ring: oklch(0.7 0.25 320);
+  --chart-1: oklch(0.7 0.25 320);
+  --chart-2: oklch(0.5 0.3 280);
+  --chart-3: oklch(0.6 0.2 300);
+  --chart-4: oklch(0.65 0.22 340);
+  --chart-5: oklch(0.55 0.25 260);
+  --sidebar: oklch(0.1 0.02 280);
+  --sidebar-foreground: oklch(0.98 0 0);
+  --sidebar-primary: oklch(0.7 0.25 320);
+  --sidebar-primary-foreground: oklch(0.98 0 0);
+  --sidebar-accent: oklch(0.2 0.03 280);
+  --sidebar-accent-foreground: oklch(0.98 0 0);
+  --sidebar-border: oklch(0.25 0.02 280);
+  --sidebar-ring: oklch(0.7 0.25 320);
+}
+
+@theme inline {
+  --font-sans: "Inter", "Inter Fallback", system-ui, sans-serif;
+  --font-mono: "Geist Mono", "Geist Mono Fallback", monospace;
+  --font-display: "Space Grotesk", "Space Grotesk Fallback", system-ui, sans-serif;
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-chart-1: var(--chart-1);
+  --color-chart-2: var(--chart-2);
+  --color-chart-3: var(--chart-3);
+  --color-chart-4: var(--chart-4);
+  --color-chart-5: var(--chart-5);
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+  --color-sidebar: var(--sidebar);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-ring: var(--sidebar-ring);
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  
+  /* Modern focus management - only show outlines on keyboard navigation */
+  *:focus {
+    outline: none;
+  }
+  
+  *:focus-visible {
+    outline: 2px solid hsl(var(--ring));
+    outline-offset: 2px;
+  }
+  
+  body {
+    @apply bg-background text-foreground;
+  }
+}
+
+/* Smooth scrolling */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--background);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--muted);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--muted-foreground);
+}
+
+/* Selection color */
+::selection {
+  background: oklch(0.7 0.25 320 / 0.3);
+  color: var(--foreground);
+}
+
+/* Added slow spin animation for footer logo */
+@keyframes spin-slow {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.animate-spin-slow {
+  animation: spin-slow 15s linear infinite;
+}
+
+/* Video background optimizations */
+video {
+  object-fit: cover;
+  object-position: center;
+}
+
+/* Ensure content is always above video background */
+.relative.z-10 {
+  position: relative;
+  z-index: 10;
+}
+
+/* Improve card visibility over video background */
+.bg-card {
+  background-color: rgba(var(--card-rgb, 18, 18, 30), 0.85);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+/* Enhanced text readability over video */
+.text-foreground {
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.3);
+}
+
+.text-muted-foreground {
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.2);
+}
+
+/* Footer glassmorphism enhancements */
+footer {
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+}
+
+/* Enhanced glassmorphism for footer cards */
+footer .bg-white\/10 {
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+}
+
+footer .bg-white\/20 {
+  background: rgba(255, 255, 255, 0.2);
+  backdrop-filter: blur(15px);
+  -webkit-backdrop-filter: blur(15px);
+}
+
+/* Smooth gradient animations for footer */
+@keyframes gradient-shift {
+  0%, 100% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+}
+
+.animate-gradient {
+  background-size: 200% 200%;
+  animation: gradient-shift 8s ease infinite;
+}
+
+/* Global spacing optimizations */
+section + section {
+  margin-top: 0;
+}
+
+/* Improved section flow */
+main section:not(:first-child) {
+  padding-top: 4rem;
+}
+
+@media (min-width: 768px) {
+  main section:not(:first-child) {
+    padding-top: 5rem;
+  }
+}
+
+/* Better content spacing */
+.max-w-6xl > *:not(:last-child) {
+  margin-bottom: 0;
+}
+
+/* Optimized card spacing */
+.grid > * {
+  margin-bottom: 0;
+}
+
+/* Enhanced scroll behavior and responsive improvements */
+
+/* Ensure sections have proper spacing for navigation offset */
+section[id] {
+  scroll-margin-top: 100px;
+}
+
+/* Mobile-specific scroll margin adjustments */
+@media (max-width: 768px) {
+  section[id] {
+    scroll-margin-top: 80px;
+  }
+}
+
+/* Enhanced scroll-to-top button positioning */
+.scroll-to-top-button {
+  position: fixed;
+  bottom: 1.5rem;
+  right: 1.5rem;
+  z-index: 50;
+}
+
+@media (max-width: 640px) {
+  .scroll-to-top-button {
+    bottom: 1.25rem;
+    right: 1.25rem;
+    width: 3rem;
+    height: 3rem;
+  }
+  
+  .scroll-to-top-button svg {
+    width: 48px;
+    height: 48px;
+  }
+}
+
+/* Navigation enhancements */
+.card-nav-container {
+  transition: transform 0.3s ease, opacity 0.3s ease;
+}
+
+/* Improved touch targets for mobile */
+@media (max-width: 768px) {
+  .nav-card-link {
+    padding: 0.5rem 0;
+    min-height: 44px;
+    display: flex;
+    align-items: center;
+  }
+  
+  .hamburger-menu {
+    min-width: 44px;
+    min-height: 44px;
+  }
+}
+
+/* Enhanced focus states for accessibility - only show on keyboard navigation */
+.nav-card-link:focus-visible,
+.hamburger-menu:focus-visible,
+.scroll-to-top-button:focus-visible {
+  outline: 2px solid #5227FF;
+  outline-offset: 2px;
+}
+
+/* Remove focus outline on mouse clicks */
+.nav-card-link:focus:not(:focus-visible),
+.hamburger-menu:focus:not(:focus-visible),
+.scroll-to-top-button:focus:not(:focus-visible) {
+  outline: none;
+}
+
+/* Smooth transitions for all interactive elements */
+.nav-card,
+.scroll-to-top-button,
+.card-nav-cta-button {
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* Prevent layout shift during navigation animations */
+.card-nav {
+  contain: layout style paint;
+}
+
+/* Enhanced backdrop blur support */
+@supports (backdrop-filter: blur(12px)) {
+  .card-nav {
+    backdrop-filter: blur(12px);
+  }
+}
+
+/* Fallback for browsers without backdrop-filter */
+@supports not (backdrop-filter: blur(12px)) {
+  .card-nav {
+    background-color: rgba(15, 23, 42, 0.95);
+  }
+}
+
+/* Improved text rendering */
+.nav-card-label,
+.nav-card-link {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Enhanced hover states */
+@media (hover: hover) {
+  .nav-card:hover {
+    transform: translateY(-2px) scale(1.02);
+  }
+  
+  .scroll-to-top-button:hover {
+    transform: scale(1.08);
+  }
+  
+  .scroll-to-top-button:active {
+    transform: scale(0.95);
+  }
+}
+
+/* Reduced motion preferences */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  
+  .nav-card,
+  .scroll-to-top-button,
+  .card-nav-container {
+    transition: none;
+  }
+  
+  .nav-card:hover {
+    transform: none;
+  }
+}
