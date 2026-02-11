@@ -1,25 +1,25 @@
 "use client"
 
 import Link from "next/link"
-import { ArrowUpRight, Mail, Github, Linkedin, MapPin, Clock } from "lucide-react"
+import { ArrowUpRight, Mail, MessageCircle, Linkedin, MapPin, Clock } from "lucide-react"
 import CircularText from "./circular-text"
 
 const socialLinks = [
   {
     name: "LinkedIn",
-    href: "https://linkedin.com/in/abhijitsurain",
+    href: "https://www.linkedin.com/in/abhijit-surain/",
     icon: Linkedin,
     color: "hover:text-[#0077B5]"
   },
   {
-    name: "GitHub", 
-    href: "https://github.com/abhijitsurain",
-    icon: Github,
-    color: "hover:text-white"
+    name: "WhatsApp", 
+    href: "https://wa.me/917595946055",
+    icon: MessageCircle,
+    color: "hover:text-[#25D366]"
   },
   {
     name: "Email",
-    href: "mailto:contact@abhijitsurain.com",
+    href: "mailto:abhifreelance121@gmail.com",
     icon: Mail,
     color: "hover:text-[#FF9FFC]"
   }

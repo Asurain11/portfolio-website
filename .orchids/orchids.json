@@ -1,7 +1,0 @@
-{
-  "projectId": "e31fa031-0c1e-49c4-87a5-b76e3c0a045b",
-  "createdAt": 1769965471647,
-  "startupCommands": [
-    "pnpm install; pnpm run dev"
-  ]
-}
