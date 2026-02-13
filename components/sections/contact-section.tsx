@@ -28,7 +28,7 @@ export default function ContactSection() {
         <ScrollReveal delay={0.3}>
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4 mb-16">
             <a
-              href="mailto:contact@abhijitsurain.com"
+              href="mailto:abhifreelance121@gmail.com"
               className="px-8 py-4 bg-gradient-to-r from-[#FF9FFC] to-[#5227FF] text-white rounded-full font-medium hover:scale-105 transition-transform duration-300 shadow-lg shadow-[#5227FF]/25"
             >
               Send an Email

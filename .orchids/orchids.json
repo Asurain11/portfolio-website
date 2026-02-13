@@ -1,0 +1,9 @@
+{
+  "projectId": "cbf88722-4486-4bb4-86a0-6fcd2ed0dc3d",
+  "createdAt": 1770991087819,
+  "version": "1.0",
+  "startupCommands": [
+    "npm install --prefix \"C:/Users/surai/OneDrive/Desktop/portfolio-website-build-2 (1) - Copy\"; npx --prefix \"C:/Users/surai/OneDrive/Desktop/portfolio-website-build-2 (1) - Copy\" next dev --port 3001"
+  ],
+  "templateId": "any"
+}

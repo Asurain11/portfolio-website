@@ -53,8 +53,7 @@ export default function HeroSection() {
 
         <ScrollReveal delay={0.6}>
           <p className="text-lg md:text-xl text-white/80 max-w-2xl mx-auto mb-12 leading-relaxed">
-            Crafting premium interactive web experiences with advanced motion design, parallax effects, and elite
-            front-end craftsmanship.
+            Building responsive web solutions and data-driven dashboards with modern front-end technologies and AI-assisted development.
           </p>
         </ScrollReveal>
 

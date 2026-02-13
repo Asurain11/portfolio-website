@@ -1,84 +1,75 @@
-# Portfolio Website
+# Abhijit Surain - Portfolio Website
 
-A modern, responsive portfolio website built with Next.js, TypeScript, and Tailwind CSS.
+A modern, responsive portfolio website showcasing web development and data analytics expertise.
 
-## Features
+## 🚀 Tech Stack
 
-- 🎨 Modern design with smooth animations
-- 📱 Fully responsive across all devices
-- ⚡ Fast performance with Next.js 16
-- 🎭 Interactive scroll animations with GSAP
-- 🌊 Smooth scrolling with Lenis
-- 📊 Real-time scroll progress indicator
-- 🎯 Optimized for SEO and accessibility
-
-## Tech Stack
-
-- **Framework:** Next.js 16.0.10
-- **Language:** TypeScript
+- **Framework:** Next.js 16 with TypeScript
 - **Styling:** Tailwind CSS
-- **Animations:** GSAP, Framer Motion
-- **Smooth Scroll:** Lenis
-- **Icons:** Lucide React
+- **Animations:** GSAP, Framer Motion, Lenis
+- **Backend:** Next.js API Routes with Nodemailer
+- **Deployment:** Netlify/Vercel ready
 
-## Getting Started
+## ✨ Features
 
-### Prerequisites
+- 🎨 Modern, responsive design
+- 📧 Functional contact form with email notifications
+- 📊 Analytics tracking
+- 📬 Newsletter subscription
+- 🔒 Rate limiting and security
+- ⚡ Optimized performance
 
-- Node.js 18 or higher
-- npm or pnpm
+## 🛠️ Setup
 
-### Installation
-
-1. Clone the repository
-2. Install dependencies:
+1. Install dependencies:
    ```bash
    npm install
-   # or
-   pnpm install
    ```
 
-3. Run the development server:
+2. Configure environment variables in `.env.local`:
+   ```env
+   EMAIL_USER=your_email@gmail.com
+   EMAIL_PASSWORD=your_gmail_app_password
+   ```
+
+3. Run development server:
    ```bash
    npm run dev
-   # or
-   pnpm dev
    ```
 
-4. Open [http://localhost:3000](http://localhost:3000) in your browser
+4. Open [http://localhost:3000](http://localhost:3000)
 
-## Build for Production
+## 📦 Build & Deploy
 
 ```bash
 npm run build
 npm start
 ```
 
-## Deployment
+### Environment Variables for Production
 
-This project is optimized for deployment on:
-- Netlify (recommended)
-- Vercel
-- Any static hosting service
+Add to your hosting platform (Netlify/Vercel):
+- `EMAIL_USER` - Your Gmail address
+- `EMAIL_PASSWORD` - Gmail App Password
 
-### Netlify Deployment
-
-1. Connect your repository to Netlify
-2. Build settings are configured in `netlify.toml`
-3. Deploy automatically on push to main branch
-
-## Project Structure
+## 📁 Project Structure
 
 ```
-├── app/                 # Next.js app directory
-├── components/          # Reusable React components
-├── hooks/              # Custom React hooks
-├── lib/                # Utility functions
+├── app/                 # Next.js pages and API routes
+├── components/          # React components
+├── hooks/              # Custom hooks
+├── lib/                # Utilities
 ├── public/             # Static assets
-├── styles/             # Global styles
-└── netlify.toml        # Netlify configuration
+└── styles/             # Global styles
 ```
 
-## License
+## 📧 API Endpoints
 
-© 2025 Abhijit Surain. All rights reserved.
+- `POST /api/contact` - Contact form submission
+- `POST /api/newsletter` - Newsletter subscription
+- `GET /api/analytics` - Analytics data
+- `GET /api/health` - Health check
+
+## 📄 License
+
+© 2026 Abhijit Surain. All rights reserved.

@@ -28,8 +28,7 @@ export default function AboutSection() {
 
             <ScrollReveal delay={0.3}>
               <p className="text-lg text-muted-foreground leading-relaxed">
-                Currently at Webbsky Technology, I specialize in building premium interactive web experiences that merge
-                advanced motion design with elite front-end craftsmanship.
+                Currently at Webbsky Technology, I leverage AI-assisted tools and modern frameworks to build responsive websites and interactive data dashboards that help businesses make informed decisions.
               </p>
             </ScrollReveal>
           </div>

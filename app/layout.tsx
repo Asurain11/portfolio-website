@@ -12,6 +12,11 @@ export const metadata: Metadata = {
     "Premium interactive web experiences with advanced motion design, parallax effects, and elite front-end craftsmanship. Web Designer and Front-End Developer based in India.",
   keywords: ["Web Designer", "Front-End Developer", "React", "TypeScript", "Data Visualization", "UI/UX", "India"],
   authors: [{ name: "Abhijit Surain" }],
+  icons: {
+    icon: "/images/logo.png",
+    shortcut: "/images/logo.png",
+    apple: "/images/logo.png",
+  },
   openGraph: {
     title: "Abhijit Surain | Web Designer & Front-End Developer",
     description:
